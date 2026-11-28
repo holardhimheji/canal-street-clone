@@ -10,5 +10,7 @@ A responsive market landing page built with **HTML, CSS and vanilla JavaScript**
 
 This is an educational recreation, not the official Canal Street Market website.
 
+view live @ https://holardhimheji.github.io/canal-street-clone/
+
 ##Author
 ##Oladapo Quareeb
